@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  web1:
+    image: shayanpramanik/nginxproject
+    container_name: web1_container
+    ports:
+      - "81:80"
+    restart: always
+
+  web2:
+    image: shayanpramanik/abc
+    container_name: web2_container
+    ports:
+      - "5001:5000"
+    restart: always
